@@ -1,7 +1,0 @@
-Timestamp,DeviceId,ActionType,RemoteUrl
-2026-01-01T10:00:00Z,SYNTH-1,ConnectionSuccess,https://claude.ai
-2026-01-01T10:00:00Z,SYNTH-2,ConnectionSuccess,https://claude.ai
-2026-01-01T10:00:00Z,SYNTH-3,ConnectionSuccess,https://claude.ai
-2026-01-01T10:00:00Z,SYNTH-4,ConnectionSuccess,https://claude.ai
-2026-01-01T10:00:00Z,SYNTH-5,ConnectionSuccess,https://claude.ai
-2026-01-01T10:00:00Z,SYNTH-6,ConnectionSuccess,https://claude.ai

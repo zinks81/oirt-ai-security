@@ -1,6 +1,0 @@
-timestamp,device,kind,destination,process,outcome
-2026-01-01T10:00:00Z,LAB-01,dns,chatgpt.com,,success
-2026-01-01T10:01:00Z,LAB-01,proxy,https://claude.ai/chat/example,,allowed
-2026-01-01T10:02:00Z,LAB-02,process,,ollama.exe,success
-2026-01-01T10:03:00Z,LAB-02,proxy,chat.deepseek.com,,blocked
-2026-01-01T10:04:00Z,LAB-03,dns,chatgpt.com.example.org,,success
