@@ -1,0 +1,31 @@
+{
+  "domains": {
+    "chatgpt.com": "ChatGPT",
+    "chat.openai.com": "ChatGPT",
+    "api.openai.com": "OpenAI API",
+    "claude.ai": "Claude",
+    "api.anthropic.com": "Anthropic API",
+    "gemini.google.com": "Gemini",
+    "copilot.microsoft.com": "Microsoft Copilot",
+    "perplexity.ai": "Perplexity",
+    "chat.deepseek.com": "DeepSeek",
+    "api.deepseek.com": "DeepSeek API",
+    "grok.com": "Grok",
+    "cursor.com": "Cursor",
+    "api.cursor.sh": "Cursor",
+    "chat.mistral.ai": "Mistral",
+    "api.mistral.ai": "Mistral API",
+    "huggingface.co": "Hugging Face",
+    "poe.com": "Poe"
+  },
+  "processes": {
+    "ollama.exe": "Ollama",
+    "ollama": "Ollama",
+    "lm studio.exe": "LM Studio",
+    "lm-studio": "LM Studio",
+    "cursor.exe": "Cursor",
+    "cursor": "Cursor",
+    "chatgpt.exe": "ChatGPT",
+    "claude.exe": "Claude"
+  }
+}

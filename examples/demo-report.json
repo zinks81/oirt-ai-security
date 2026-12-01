@@ -1,0 +1,25 @@
+{
+  "tool_version": "0.4.0",
+  "report_type": "aggregate",
+  "min_group_size": 5,
+  "suppression_applied": true,
+  "summary": [
+    {
+      "service": "ChatGPT",
+      "policy": "approved",
+      "outcome": "unknown",
+      "evidence": "dns_domain_match",
+      "events": 6,
+      "distinct_devices": 6
+    },
+    {
+      "service": "Ollama",
+      "policy": "unclassified",
+      "outcome": "unknown",
+      "evidence": "process_name_match",
+      "events": 6,
+      "distinct_devices": 6
+    }
+  ],
+  "limitations": "Metadata matches are investigation leads, not proof of human use, prompt submission, data leakage or policy violations. Counts represent records, not people or sessions. Device tokens remain pseudonymous. Threshold suppression is not anonymization or differential privacy; comparisons across overlapping reports can reveal information."
+}

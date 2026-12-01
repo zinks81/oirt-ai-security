@@ -1,0 +1,14 @@
+timestamp,device,kind,destination,process,outcome
+2026-01-01T10:00:00Z,SYNTH-1,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-1,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-2,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-2,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-3,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-3,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-4,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-4,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-5,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-5,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-6,dns,chatgpt.com,,unknown
+2026-01-01T10:01:00Z,SYNTH-6,process,,ollama.exe,unknown
+2026-01-01T10:00:00Z,SYNTH-SMALL,dns,claude.ai,,unknown
