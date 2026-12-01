@@ -1,0 +1,33 @@
+name: tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  unittest:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.12", "3.13"]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and exercise offline container
+        shell: bash
+        run: |
+          docker build -t oirt:test .
+          mkdir -p runtime
+          python keygen.py runtime/audit.key
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user "$(id -u):$(id -g)" -v "$PWD/examples:/input:ro" -v "$PWD/runtime:/output" oirt:test /input/demo.csv --key-file /output/audit.key --policy /input/policy.json -o /output/report.json
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user "$(id -u):$(id -g)" -v "$PWD/runtime:/output" --entrypoint python oirt:test /app/dashboard.py /output/report.json -o /output/index.html
+          python -c "import json; r=json.load(open('runtime/report.json')); assert r['report_type']=='aggregate' and len(r['summary'])==2 and 'findings' not in r; assert 'Local security' in open('runtime/index.html').read()"
