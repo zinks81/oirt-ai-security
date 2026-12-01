@@ -1,0 +1,24 @@
+test_bad_row (test_ai_audit.AuditTests.test_bad_row) ... ok
+test_domain_boundary (test_ai_audit.AuditTests.test_domain_boundary) ... ok
+test_key (test_ai_audit.AuditTests.test_key) ... ok
+test_process (test_ai_audit.AuditTests.test_process) ... ok
+test_sample (test_ai_audit.AuditTests.test_sample) ... ok
+test_cli_refuses_overwrite_and_is_owner_only (test_ai_audit.ExtraTests.test_cli_refuses_overwrite_and_is_owner_only) ... ok
+test_group_threshold_met (test_ai_audit.ExtraTests.test_group_threshold_met) ... ok
+test_policy_validation (test_ai_audit.ExtraTests.test_policy_validation) ... ok
+test_small_group_suppressed (test_ai_audit.ExtraTests.test_small_group_suppressed) ... ok
+test_time_range_and_zoneless (test_ai_audit.ExtraTests.test_time_range_and_zoneless) ... ok
+test_empty_file (test_oirt.RegressionTests.test_empty_file) ... ok
+test_event_id_label_matches (test_oirt.RegressionTests.test_event_id_label_matches) ... ok
+test_ip_at_end_of_sentence (test_oirt.RegressionTests.test_ip_at_end_of_sentence) ... ok
+test_port_number_is_not_event_id (test_oirt.RegressionTests.test_port_number_is_not_event_id) ... ok
+test_summary_counts_ips_not_scopes (test_oirt.RegressionTests.test_summary_counts_ips_not_scopes) ... ok
+test_syslog_stamp_kept_raw_not_guessed (test_oirt.RegressionTests.test_syslog_stamp_kept_raw_not_guessed) ... ok
+test_version_like_string_is_not_ip (test_oirt.RegressionTests.test_version_like_string_is_not_ip) ... ok
+test_sample (test_oirt.TriageTests.test_sample) ... ok
+test_unknown_time_and_invalid_ip (test_oirt.TriageTests.test_unknown_time_and_invalid_ip) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.089s
+
+OK

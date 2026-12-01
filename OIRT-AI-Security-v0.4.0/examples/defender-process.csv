@@ -1,0 +1,7 @@
+Timestamp,DeviceId,ActionType,FileName
+2026-01-01T10:00:00Z,SYNTH-1,ProcessCreated,ollama.exe
+2026-01-01T10:00:00Z,SYNTH-2,ProcessCreated,ollama.exe
+2026-01-01T10:00:00Z,SYNTH-3,ProcessCreated,ollama.exe
+2026-01-01T10:00:00Z,SYNTH-4,ProcessCreated,ollama.exe
+2026-01-01T10:00:00Z,SYNTH-5,ProcessCreated,ollama.exe
+2026-01-01T10:00:00Z,SYNTH-6,ProcessCreated,ollama.exe
